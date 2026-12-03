@@ -1,0 +1,1 @@
+{"run": "/root/autodl-tmp/成语接龙/runs/full_run", "dictionaryId": "full", "iteration": 200, "step": 220, "validationOpenings": 2631, "episodes": 2631, "truncatedEpisodes": 0, "steps": 7432, "meanSteps": 2.824781451919422, "elapsedSeconds": 68.5685, "device": "cuda"}

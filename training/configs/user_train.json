@@ -1,0 +1,17 @@
+{
+  "dictionaryId": "tiny",
+  "profileDir": "data/profiles/tiny",
+  "device": "cpu",
+  "seed": 20261202,
+  "network": { "hiddenLayers": [128, 128], "activation": "relu" },
+  "learningRate": 1e-3,
+  "alpha": 0.03,
+  "beta": 0.1,
+  "lambda": 0.0,
+  "iterations": 2,
+  "episodesPerIteration": 8,
+  "batchSize": 64,
+  "maxSteps": 256,
+  "saveInterval": 1,
+  "modelId": "klent-tiny"
+}

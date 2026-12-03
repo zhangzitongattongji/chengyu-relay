@@ -1,0 +1,26 @@
+{
+  "formatVersion": 1,
+  "modelId": "klent-full",
+  "protocolVersion": 1,
+  "encoderVersion": "klent-used-required-toplay-v1",
+  "rulesVersion": "idiom-chain-v1",
+  "dictionaryId": "full",
+  "vocabHash": "28759d3bfff8b497c68f92e751748bde5253ed8a773979991e4969c4dc95732f",
+  "charHash": "5cb8a50f4a99ac00d822e5478f71e52c9ecfffa6b8569984114cc7ce8ba7c3f7",
+  "wordCount": 29502,
+  "characterCount": 4846,
+  "network": {
+    "wordCount": 29502,
+    "characterCount": 4846,
+    "inputSize": 34349,
+    "hiddenLayers": [
+      256,
+      256
+    ],
+    "activation": "relu",
+    "policyHead": "linear-logits",
+    "qHead": "tanh-action-q"
+  },
+  "trainedIteration": 200,
+  "trainedStep": 220
+}

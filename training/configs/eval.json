@@ -1,0 +1,11 @@
+{
+  "dictionaryId": "tiny",
+  "profileDir": "data/profiles/tiny",
+  "device": "cpu",
+  "seed": 20261202,
+  "network": { "hiddenLayers": [128, 128], "activation": "relu" },
+  "alpha": 0.03,
+  "beta": 0.1,
+  "lambda": 0.0,
+  "maxSteps": 256
+}

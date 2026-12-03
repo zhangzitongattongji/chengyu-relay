@@ -1,0 +1,24 @@
+{
+  "dictionaryId": "full",
+  "profileDir": "data/profiles/full",
+  "device": "cuda",
+  "seed": 20261202,
+  "network": {
+    "hiddenLayers": [
+      256,
+      256
+    ],
+    "activation": "relu"
+  },
+  "learningRate": 0.001,
+  "alpha": 0.03,
+  "beta": 0.1,
+  "lambda": 0.5,
+  "iterations": 200,
+  "episodesPerIteration": 16,
+  "batchSize": 128,
+  "maxSteps": 128,
+  "saveInterval": 10,
+  "modelId": "klent-full",
+  "_configPath": "/root/autodl-tmp/成语接龙/training/configs/full_gpu_train.json"
+}
